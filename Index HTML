@@ -1,1 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arman Clothes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+<header>
+    <h1>Arman Clothes</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Fashion For Everyone</h2>
+    <p>Latest Clothes Collection</p>
+    <button onclick="showMessage()">Shop Now</button>
+</section>
+
+<section class="products">
+
+    <div class="card">
+        <img src="https://via.placeholder.com/200">
+        <h3>Men Shirt</h3>
+        <p>Price: Rs. 2500</p>
+        <button>Add Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/200">
+        <h3>Women Dress</h3>
+        <p>Price: Rs. 3500</p>
+        <button>Add Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/200">
+        <h3>Jacket</h3>
+        <p>Price: Rs. 5000</p>
+        <button>Add Cart</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Arman Clothes</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
